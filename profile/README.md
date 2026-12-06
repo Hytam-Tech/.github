@@ -3,19 +3,5 @@
 </p>
 
 <p align="center">
-  <a href="https://hytamtech.web.id">
-    <img src="https://img.shields.io/badge/Website-hytamtech.web.id-1C1C22?style=for-the-badge&logo=googlechrome&logoColor=F4F4F5&labelColor=0E0E11" alt="Website" height="28">
-  </a>
-  &nbsp;
-  <a href="https://discord.gg/vce8zKga2">
-    <img src="https://img.shields.io/badge/Discord-Join%20Server-1C1C22?style=for-the-badge&logo=discord&logoColor=F4F4F5&labelColor=0E0E11" alt="Discord" height="28">
-  </a>
-  &nbsp;
-  <a href="mailto:hello@hytamtech.web.id">
-    <img src="https://img.shields.io/badge/Email-hello%40hytamtech.web.id-1C1C22?style=for-the-badge&logo=maildotru&logoColor=F4F4F5&labelColor=0E0E11" alt="Email" height="28">
-  </a>
-  &nbsp;
-  <a href="https://github.com/orgs/Hytam-Tech/repositories">
-    <img src="https://img.shields.io/badge/GitHub-Repositories-1C1C22?style=for-the-badge&logo=github&logoColor=F4F4F5&labelColor=0E0E11" alt="Repositories" height="28">
-  </a>
+  <a href="https://hytamtech.web.id"><img src="https://img.shields.io/badge/Web-18181D?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjRGNEY1IiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxwYXRoIGQ9Ik0xMiAyYTE0LjUgMTQuNSAwIDAgMCAwIDIwIDE0LjUgMTQuNSAwIDAgMCAwLTIwIi8%2BPHBhdGggZD0iTTIgMTJoMjAiLz48L3N2Zz4%3D" alt="Web" height="28"></a>&nbsp;&nbsp;<a href="https://discord.gg/vce8zKga2"><img src="https://img.shields.io/badge/Discord-18181D?style=for-the-badge&logo=discord&logoColor=F4F4F5" alt="Discord" height="28"></a>&nbsp;&nbsp;<a href="mailto:hello@hytamtech.web.id"><img src="https://img.shields.io/badge/Email-18181D?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjRGNEY1IiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB3aWR0aD0iMjAiIGhlaWdodD0iMTYiIHg9IjIiIHk9IjQiIHJ4PSIyIi8%2BPHBhdGggZD0ibTIyIDctOC45NyA1LjdhMS45NCAxLjk0IDAgMCAxLTIuMDYgMEwyIDciLz48L3N2Zz4%3D" alt="Email" height="28"></a>&nbsp;&nbsp;<a href="https://github.com/orgs/Hytam-Tech/repositories"><img src="https://img.shields.io/badge/GitHub-18181D?style=for-the-badge&logo=github&logoColor=F4F4F5" alt="GitHub" height="28"></a>
 </p>
